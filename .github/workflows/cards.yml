@@ -23,6 +23,7 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: DenverCoder1/github-readme-streak-stats@v1
+        continue-on-error: true
         with:
           options: user=${{ github.repository_owner }}&theme=dark&ring=e50914&fire=e50914
           path: profile/streak.svg
