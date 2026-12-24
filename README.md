@@ -1,77 +1,56 @@
-<div align="center">
-
-<!-- Replace this header later with our custom animated assets/netflix-hero.svg -->
-<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=700&size=58&duration=2500&pause=1500&color=E50914&background=141414&center=true&vCenter=true&width=900&height=120&lines=DEVELOPER-JEET;A+NETFLIX-INSPIRED+ORIGINAL" alt="Developer-Jeet" />
-
-<br />
-
-`2026` &nbsp;·&nbsp; `4 Seasons` &nbsp;·&nbsp; `Full-Stack & AI` &nbsp;·&nbsp; `Artist & Builder` &nbsp;·&nbsp; `4K Ultra HD`
-
-**I paint. I sketch. I architect software.**  
-*If I decide something needs to exist, I stick with it until it ships.*
-
-[▶ Portfolio](https://developer-jeet.vercel.app) &nbsp;&nbsp;&nbsp; [+ LinkedIn](https://linkedin.com/in/jeet-bheriya) &nbsp;&nbsp;&nbsp; [✎ Art & Socials](https://instagram.com/jeet.bheriya11) &nbsp;&nbsp;&nbsp; [◈ Pinterest](https://pinterest.com/SniPify11)
-
-</div>
-
----
-
-### ▸ Continue Watching — My Story
-
-<details open>
-<summary><b>Season 1: The Canvas</b> &nbsp; <i>(Creativity & Taste)</i></summary>
-<br>
-Before writing systems, I fell in love with painting, sketching, and visual storytelling. Art trained my eye for composition, contrast, and patience—the exact same instincts I bring to UI engineering and product design.
-</details>
-
-<details>
-<summary><b>Season 2: Relentless Execution</b> &nbsp; <i>(The Mindset)</i></summary>
-<br>
-I don't chase shortcuts. When I commit to a problem—whether it's a stubborn algorithm in Java, a complex backend bottleneck, or a blank canvas—I stay locked in until it's finished properly.
-</details>
-
-<details>
-<summary><b>Season 3: Shipping at Scale</b> &nbsp; <i>(Engineering)</i></summary>
-<br>
-Building full-stack systems across the TypeScript/Node ecosystem, real-time architecture (WebSockets, SSE, Redis/BullMQ), and autonomous AI workflows (LangGraph.js, RAG, Qdrant).
-</details>
-
-<details>
-<summary><b>Season 4: The Goal — Next Stop: Los Gatos</b> &nbsp; <i>(In Production)</i></summary>
-<br>
-I started loving Netflix for its cinema and series. Today, I admire the engineering craft behind it—resilient streaming, taste-driven personalization, and world-class UI. Building toward earning a seat on that team.
-</details>
-
----
-
-### ▸ Trending Now — Featured Releases
-
-| `98% Match` · **CodeSense AI** | `96% Match` · **ZEROwait** | `94% Match` · **PrepGrid** |
-| :--- | :--- | :--- |
-| Autonomous codebase intelligence with real-time SSE telemetry. | Restaurant table booking, virtual waitlist & floorplan workflows. | Full-stack MERN interview & preparation platform. |
-| `React 19` `Express 5` `LangGraph` `Qdrant` `Docker` | `Next.js` `React Native` `Fastify` `PostgreSQL` | `MongoDB` `Express` `React` `Node.js` |
-| [▶ Watch Repo](https://github.com/jeetbheriya/codesense-ai) | *In Active Production* | [▶ Stream Live](https://prepgrid-gamma.vercel.app/) |
-
----
-
-### ▸ Show Details & Credits
-
-* **Lead Role:** `Developer-Jeet` (Full-Stack & AI Engineer · Visual Artist)
-* **Primary Languages:** TypeScript · JavaScript (ES6+) · Java (DSA) · SQL
-* **Core Frameworks:** React 19 · Next.js · Node.js · Express · Fastify · Tailwind CSS
-* **Data & Infrastructure:** PostgreSQL · MongoDB · MySQL · Redis · BullMQ · Socket.io · SSE
-* **AI Systems:** LangGraph.js · LangChain.js · RAG · Qdrant · Pinecone · OpenAI APIs
-* **Off-Screen Interests:** Painting · Sketching · Cinema & Series · Problem Solving
-
----
-
-### ▸ Viewer Metrics
+<img src="./assets/hero.svg" width="100%" alt="JEET: developer and artist. Season 1: the road to Netflix"/>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=jeetbheriya&show_icons=true&hide_border=true&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=E5E5E5" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeetbheriya&layout=compact&hide_border=true&bg_color=141414&title_color=E50914&text_color=E5E5E5" />
+  <a href="https://linkedin.com/in/jeet-bheriya"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/jeet.bheriya11"><img src="https://img.shields.io/badge/Instagram-141414?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://pinterest.com/SniPify11"><img src="https://img.shields.io/badge/Pinterest-141414?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"/></a>
 </p>
 
+> **Synopsis:** A developer with an artist’s eye takes on daily coding challenges and algorithm deep-dives, one episode at a time, with Netflix as the goal.
+
+<img src="./assets/ep1.svg" width="100%" alt="Episode 1: The Developer"/>
+
+**Languages**<br/>
+![Java](https://img.shields.io/badge/Java-141414?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-141414?style=for-the-badge&logo=javascript) ![Python](https://img.shields.io/badge/Python-141414?style=for-the-badge&logo=python) ![HTML5](https://img.shields.io/badge/HTML5-141414?style=for-the-badge&logo=html5) ![CSS](https://img.shields.io/badge/CSS-141414?style=for-the-badge&logo=css&logoColor=white)
+
+**Frontend**<br/>
+![React](https://img.shields.io/badge/React-141414?style=for-the-badge&logo=react) ![Tailwind](https://img.shields.io/badge/Tailwind-141414?style=for-the-badge&logo=tailwindcss) ![Bootstrap](https://img.shields.io/badge/Bootstrap-141414?style=for-the-badge&logo=bootstrap) ![EJS](https://img.shields.io/badge/EJS-141414?style=for-the-badge&logo=ejs) ![Chart.js](https://img.shields.io/badge/Chart.js-141414?style=for-the-badge&logo=chartdotjs)
+
+**Backend and data**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-141414?style=for-the-badge&logo=nodedotjs) ![Express](https://img.shields.io/badge/Express-141414?style=for-the-badge&logo=express) ![Django](https://img.shields.io/badge/Django-141414?style=for-the-badge&logo=django) ![Socket.io](https://img.shields.io/badge/Socket.io-141414?style=for-the-badge&logo=socketdotio) ![Nodemon](https://img.shields.io/badge/Nodemon-141414?style=for-the-badge&logo=nodemon) ![MongoDB](https://img.shields.io/badge/MongoDB-141414?style=for-the-badge&logo=mongodb) ![MySQL](https://img.shields.io/badge/MySQL-141414?style=for-the-badge&logo=mysql&logoColor=white)
+
+<img src="./assets/ep2.svg" width="100%" alt="Episode 2: The Artist"/>
+
+When I’m not writing code, I’m painting or sketching. See what inspires me on [Pinterest](https://pinterest.com/SniPify11).
+
+<!-- Add 3 artworks to assets/art/, then delete this line and the closing line below
 <p align="center">
-  <sub><i>"Because the best engineering feels like great cinema—effortless on the surface, obsessive underneath."</i></sub>
+  <img src="./assets/art/1.jpg" width="32%" alt="Artwork 1"/>
+  <img src="./assets/art/2.jpg" width="32%" alt="Artwork 2"/>
+  <img src="./assets/art/3.jpg" width="32%" alt="Artwork 3"/>
 </p>
+-->
+
+<img src="./assets/ep3.svg" width="100%" alt="Episode 3: The Grind"/>
+
+Currently working on daily coding challenges and algorithm deep-dives to sharpen my problem-solving.
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats"/>
+  <img src="./profile/top-langs.svg" alt="Top languages"/><br/>
+  <img src="./profile/streak.svg" alt="Contribution streak"/>
+</p>
+
+<img src="./assets/ep4.svg" width="100%" alt="Episode 4: The Work"/>
+
+My projects are pinned just below this page.
+
+<!-- Fill in your two or three best projects, then delete this line and the closing line below
+| Project | What it does | Built with |
+|---|---|---|
+| [Name](link) | One clear sentence | React, Node.js |
+-->
+
+<img src="./assets/ep5.svg" width="100%" alt="Episode 5: Destination Netflix"/>
+
+<p align="center"><b>Next season is in production.</b><br/>Want to collaborate? <a href="https://linkedin.com/in/jeet-bheriya">Message me on LinkedIn</a>.</p>
